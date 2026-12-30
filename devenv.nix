@@ -20,9 +20,9 @@
 
   enterTest = ''
     echo "==> Testing xpdig module"
-    xpdig --version
+    xpdig version
     echo "==> Testing crossplane-cli (from xpdig module)"
-    crossplane --version
+    crossplane version --client
     echo "==> Testing install-k9s-xpdig-plugin is on PATH"
     which install-k9s-xpdig-plugin
     echo "==> Testing ash wrapper script exists"
